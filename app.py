@@ -223,7 +223,7 @@ st.markdown("""
     <p style="color: #FF1493; margin: 0 0 6px 0; font-weight: bold; font-size: 17px;">💡 핑크택스(Pink Tax)란?</p>
     <p style="color: #333333; margin: 0; line-height: 1.6; font-size: 14.5px;">
         동일한 성분, 기능, 용량의 제품·서비스임에도 단순히 <b>'여성용'</b> 마케팅 라벨이나 디자인이 적용되었다는 이유로 가격이 더 비싸지는 <b>성별 기반 가격 차별 현상</b>을 뜻합니다.<br>
-        <small style="color: #777777; font-style: italic;">(반대로 남성향 마케팅을 통해 가격 거품을 형성하는 현상은 '블루택스'니다.)</small>
+        <small style="color: #777777; font-style: italic;">(반대로 남성향 마케팅을 통해 가격 거품을 형성하는 현상은 '블루택스'입니다.)</small>
     </p>
 </div>
 """, unsafe_allow_html=True)
